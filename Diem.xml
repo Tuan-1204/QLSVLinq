@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ListDiem>
+	<Diem>
+		<Masv>SV01</Masv>
+		<Mamon>M01</Mamon>
+		<DiemSo>4.5</DiemSo>
+	</Diem>
+	<Diem>
+		<Masv>SV02</Masv>
+		<Mamon>M01</Mamon>
+		<DiemSo>8.5</DiemSo>
+	</Diem>
+</ListDiem>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ListSinhVien>
+	<SinhVien>
+		<Masv>SV01</Masv>
+		<Hoten>Nguyễn Văn A</Hoten>
+		<Gioitinh>Nam</Gioitinh>
+	</SinhVien>
+	<SinhVien>
+		<Masv>SV02</Masv>
+		<Hoten>Trần Thị B</Hoten>
+		<Gioitinh>Nữ</Gioitinh>
+	</SinhVien>
+</ListSinhVien>

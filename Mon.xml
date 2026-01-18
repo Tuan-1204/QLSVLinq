@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ListMon>
+	<Mon>
+		<Mamon>M01</Mamon>
+		<Tenmon>Lập trình Service</Tenmon>
+		<SoTC>3</SoTC>
+	</Mon>
+	<Mon>
+		<Mamon>M02</Mamon>
+		<Tenmon>Cơ sở dữ liệu</Tenmon>
+		<SoTC>2</SoTC>
+	</Mon>
+</ListMon>
